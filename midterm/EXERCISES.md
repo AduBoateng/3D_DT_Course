@@ -89,7 +89,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Watch Exercise A5 – Twinmotion Video](figures/track-a/a5_result.png)
+![Watch Exercise A5 – Twinmotion Video](figures/track-a/a5_result.mp4)
 
 **Reflection**
 
